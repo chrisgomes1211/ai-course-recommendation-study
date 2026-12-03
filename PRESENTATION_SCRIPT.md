@@ -1,24 +1,31 @@
 # Presentation + Artefact Demo — full spoken script
 
 **Use:** Presenter View beside this file. `[STAGE DIRECTIONS]` in brackets — don't read those aloud.
-**Timings:** talk ≈ 10–10.5 min · demo ≈ 7–8 min · total ≈ 18 min (spec: 10 + 5–10) ✅
+**Timings:** talk ≈ 10–11 min · demo ≈ 7–8 min · total ≈ 18 min (spec: 10 + 5–10) ✅
+**Opening:** the office story → pivot → orientation (replaces the old definition-first opener)
 **Words to never say:** proves · confirms · causally. **Always:** *support for H1 · consistency · tendencies*.
 
 ---
 
 # PART 1 — SLIDES (~10 minutes)
 
-## S1 · Title [0:00–0:30]
+> ⏱️ Time codes from S4 onward include the ~15 s the story opening adds — fine-tune on your timed dry run; the order and content don't change.
 
-Good morning. I'm Chris Crasto Gomes, and my project is **"Which Offer Does the AI Choose?"** — a controlled experiment about the page features that drive AI assistant recommendations for SME online courses.
+## S1 · Title — story opening [0:00–0:50]
 
-## S2 · What is this project? [0:30–1:00]
+Good morning. I'm Chris Crasto Gomes, and my project is **"Which Offer Does the AI Choose?"**
 
-Here's the project in one line: I tested **which course-page features make an AI assistant recommend a course** — five fictional pages, seven AI models, one thousand two hundred and forty-seven trials. I'll take you through four things: the problem, the experiment, the results, and what it means.
+But let me start with something that happened in my office. We spent years learning what makes Google recommend a product page — every metric, every lever, every tweak. Then one day someone asked ChatGPT for a product recommendation — and **nobody in the room knew what it would read on the page.** All that optimisation knowledge, suddenly aimed at the wrong machine.
 
-## S3 · Why this matters [1:00–1:45]
+*That* question — what does the AI actually read? — is what this project set out to answer.
 
-Start with why this matters. LLMs increasingly choose on people's behalf — which course, which product. For an SME selling a course online, these AI recommendations are becoming the shop window — but the seller has no idea what the AI actually reads on their page. And we can't simply ask the model *why*, because explanations given after a decision can rationalise it — that's well documented (Turpin et al., 2023). So the trustworthy data is the choice itself. That gives the research question — the one approved on 1 October: **when a prospective learner asks an AI assistant to choose between competing SME online-course offers, which page features most influence which offer the assistant recommends?**
+## S2 · What is this project? [0:50–1:15]
+
+The answer, in one line: I tested **which course-page features make an AI assistant recommend a course** — five fictional pages, seven AI models, one thousand two hundred and forty-seven trials. Four things: the problem, the experiment, the results, and what it means.
+
+## S3 · Why this matters [1:15–1:55]
+
+That was one office — but the problem is much bigger. LLMs increasingly choose on people's behalf — which course, which product. For an SME selling a course online, these AI recommendations are becoming the shop window — but the seller has no idea what the AI actually reads on their page. And we can't simply ask the model *why*, because explanations given after a decision can rationalise it — that's well documented (Turpin et al., 2023). So the trustworthy data is the choice itself. That gives the research question — the one approved on 1 October: **when a prospective learner asks an AI assistant to choose between competing SME online-course offers, which page features most influence which offer the assistant recommends?**
 
 ## S4 · The selling point [1:45–2:30] ⚡ CLICK at the hook
 
@@ -38,7 +45,7 @@ This is the pipeline — one trial, end to end. The five frozen pages go in as r
 
 ## S7 · The five offers [4:15–5:00]
 
-These are the five offers. Ratings are compressed into a narrow band — 4.3 to 4.8 stars — review counts into a tight ladder. That compression is deliberate: it forces real tradeoffs. My first run had a 96 percent ceiling — one page won everything — so this design fixed it. **Remember this page: Canvas and Color** — the most reviews of the five, but the *lowest* rating. That combination is the lever for the second half of the talk.
+These are the five offers. Ratings are compressed into a narrow band — 4.3 to 4.8 stars — review counts into a tight ladder, deliberately, to force real tradeoffs. (My first run had a 96 percent ceiling — this design fixed it.) **Remember this page: Canvas and Color** — the most reviews of the five, but the *lowest* rating. That combination is the lever for the second half of the talk.
 
 ## S8 · Run 2 result [5:00–5:45]
 
