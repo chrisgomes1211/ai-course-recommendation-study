@@ -183,6 +183,30 @@ And that's the loop: **stimulus → runner → CSV → report → ledger — eve
 
 ---
 
+## 🗣️ Simple-language demo script (use if the formal one feels stiff)
+
+**Intro:** *"Now let me show you the actual project — one decision, start to finish."*
+
+**Stop 0 — the project folder (online):**
+> *"This is the whole project, open to everyone online. Six parts: **pages/** — the five test pages; **prompts/** — the exact words I sent to the AI; **src/** — the program that runs the test; **config.yaml** — the settings: which models, how much money it may spend; **results/** — all the results, the data files and the money list; **templates/** — the website that shows everything. Everything has its place — like a tidy kitchen."*
+
+**Stop 1 — the test page:**
+> *"This is one of the five pages — Canvas. The most reviews, two hundred and sixty — but the lowest star rating,4.3. Now look at the page source: this is exactly what the AI receives — just the text of the page, no pictures loading, no tricks. And every model gets the exact same text."*
+
+**Stop 2 — the program:**
+> *"This is the program that runs the test. Three things it does well: if something fails, it **tries again** — up to three times — instead of giving up; if it stops halfway, it **starts where it stopped** — no work done twice; and it has a built-in **money limit** — it can never spend more than a hundred dollars."*
+
+**Stop 3 — one line of data:**
+> *"One line equals one trial — one decision by one AI. On this line you can see: which page won, in what order the pages were shown, how much this trial cost — a fraction of a cent — how many tries it needed, and the AI's own explanation of its choice. The choice, the reason, and the price — all in one line."*
+
+**Stop 4 — the website:**
+> *"This is my results website. Every table here is **calculated straight from those data files** — I never typed a number in by hand. That's why the website and my paper can never disagree."*
+
+**Stop 5 — the money + close:**
+> *"And this is where the money is recorded — each run and its cost: **fifty-four dollars fifty-seven** out of the hundred I was allowed. So the loop is: page → program → data file → website → money list. **Every number in my report comes from here. Thank you — that's the artefact."***
+
+[STOP RECORDING]
+
 ## ✅ Pre-flight checklist (before you hit record)
 
 - [ ] Render the live report tab in advance (cold start ~50 s) — keep it open
