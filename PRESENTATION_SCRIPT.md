@@ -118,6 +118,23 @@ To conclude — three answers. **One: no single lever dominated** — the balanc
 
 > 🚫 **NEVER type `python -m src.run_experiment` or start the Flask run during recording** — it spends real money and appends rows to your finished dataset. Show files, don't execute runs.
 
+**GitHub repository (share this tab for Stop 0):** https://github.com/chrisgomes1211/ai-course-recommendation-study
+
+## Stop 0 · The repository — whole system in 60 sec [start of demo]
+
+*[Share the browser tab with the GitHub repo open]*
+
+"Everything starts here — this is the **whole artefact, public**. Organised by what it does:
+
+- **`pages/`** — the five course pages and the feature manifest that defines them;
+- **`prompts/`** — the exact prompts sent to the models, so any trial can be replayed;
+- **`src/`** — the runner: scheduling, retries, resume, the budget cap;
+- **`config.yaml`** — the model set, the prices, the hundred-dollar cap;
+- **`results/`** — both trial CSVs, the cost ledger, the data documentation;
+- **`templates/`** — the live report that renders everything from those CSVs.
+
+Every folder maps to a part of the report — and it's all here, so anyone can check or rerun it. Now let me show you one trial, end to end."
+
 ## Stop 1 · The stimulus [~90 sec]
 
 First, the stimuli. This is **Canvas and Color** — one of five course pages. The most reviews of the five, two hundred and sixty — but the lowest rating, 4.3. Everything on this page comes from the manifest.
