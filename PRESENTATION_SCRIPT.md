@@ -91,6 +91,27 @@ To conclude — three answers. **One: no single lever dominated** — the balanc
 
 ---
 
+## 🗣️ Plain-language alternates (optional — swap in any line that feels stiff)
+
+**S4 · The selling point:**
+> "For a seller: there are just three things on your page that actually change the AI's answer — your star rating, your teacher's credentials, and your price. Change those, and the recommendation changes. Everything else I tested made no difference.
+> For a researcher: I tested it the fair way — one thing changed at a time, everything else identical — and the whole experiment cost just fifty-four dollars. Anyone can repeat it and check if they get the same result. Most AI studies can't offer that.
+> For anyone: I didn't just write a paper — I built a live website that shows every result straight from my data, and put all my files online. Anyone can check any number for themselves. And the same system can test any product, not just courses."
+> [CLICK] "And here's the hook: one small change — thirty times the recommendations. From point-five percent… to thirty-point-eight."
+
+**S11 · Run 3 headline:**
+> "Now the heart of the study. In Run 3 I changed exactly one thing: Canvas's star rating,4.3 to4.6 — and every other word on every page stayed copy-paste identical, not one comma different. The comparison is fair: the same five models, on the same pages —597 tries before,146 after."
+> [CLICK] "Before: three wins in five hundred ninety-seven — half a percent. After: forty-five of a hundred and forty-six — thirty percent. That's a thirty-times jump from one small change. A statistics check says the odds of this being luck are less than one in a thousand. Two models are left out — they only ever saw the old pages, so including them would be unfair; they're reported separately. And the careful wording: this supports my hypothesis — it doesn't prove it."
+
+**S15 · Future work:**
+> "Future work — six next steps. First, put humans to the same test: do people choose the same pages the AI does? Second, test the expensive frontier models — do the big models share the same habits as the cheap ones? Third, run more trials so the numbers get tighter. Fourth, isolate review volume — reviews and rating travelled together, so next I change only the review count. Fifth, replicate in a different category — hotels, shoes. And sixth — a pilot with a real SME: fix their page, measure the real before-and-after. That's where the research becomes a service."
+
+**S16 · Conclusion:**
+> "To conclude — three answers. One: no single page won everything — and the balance isn't confusion. It's three different camps of models disagreeing: three always pick credentials, three always pick price, one wanders. Two: when I asked the models why, their answers matched their choices — but since they answered after deciding, I report it as consistency, not cause. Three: the weak page was held back by its low star rating — change only that, and it went from three wins in five hundred ninety-seven to forty-five of a hundred and forty-six. That supports my hypothesis. Everything here is checkable — the live report and all my files are linked on this slide. Thank you — I'm happy to take questions."
+> [SLOW DOWN — one beat per answer. On "Thank you": stop talking, look at the camera, let the silence sit.]
+
+---
+
 # PART 2 — ARTEFACT DEMO (~7–8 minutes)
 
 **Transition line:** "Now let me show you the artefact live — one trial, end to end, the same path as Figure 1."
