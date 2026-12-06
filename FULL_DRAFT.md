@@ -657,7 +657,8 @@ The complete controlled-feature matrix (`pages/features.yaml`, 11 features × 5 
 
 - **Live report page:** https://ai-course-recommendation-study.onrender.com/report
 - **Replication package (code, data, stimuli, prompts, ledger):** https://github.com/chrisgomes1211/ai-course-recommendation-study
-- **Demo video:** https://youtu.be/A4neeNWcqnk?si=IfySfi5kSa0mXWT0
+- **Presentation video:** https://youtu.be/xBrC9KlIuZs
+- **Artefact demo video:** https://youtu.be/AYGMuW0F_4k
 
 ---
 
@@ -665,19 +666,31 @@ The complete controlled-feature matrix (`pages/features.yaml`, 11 features × 5 
 # References
 
 Aggarwal, P., Aggarwal, V., Deng, Y., Sanyal, S., Salimzadeh, S., Re, C., Ranade, G., Kapoor, S. and Narayanan, A. (2024) 'GEO: generative engine optimization', in *Proceedings of the 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining*. New York: Association for Computing Machinery, pp. 5–16. https://doi.org/10.1145/3637528.3671900.
-Cialdini, R. B. (2001) 'Harnessing the science of persuasion', *Harvard Business Review*, 79(9), pp. 72–81.
-Deldjoo, Y., He, Z., McAuley, J., Korikov, A., Sanner, S., Ramisa, A., Vidal, R., Sathiamoorthy, M., Kasirzadeh, A. and Milano, S. (2024) 'A review of modern recommender systems using generative models (Gen-RecSys)', in *Proceedings of the 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining*. Barcelona, Spain, 25–29 August 2024, pp. 6448–6458. https://doi.org/10.1145/3637528.3671474.
-Kahneman, D. (2011) *Thinking, fast and slow*. New York: Farrar, Straus and Giroux.
-Kumar, A. and Lakkaraju, H. (2024) 'Manipulating large language models to increase product visibility'. *arXiv preprint* arXiv:2404.07981. Available at: https://arxiv.org/abs/2404.07981 [Accessed 26 November 2026].
-Liu, N. F., Lin, K., Hewitt, J., Paranjape, A., Bevilacqua, M., Petroni, F. and Liang, P. (2024) 'Lost in the middle: how language models use long contexts', *Transactions of the Association for Computational Linguistics*, 12, pp. 157–173.
-Lu, Y., Bartolo, M., Moore, A., Riedel, S. and Stenetorp, P. (2022) 'Fantastically ordered prompts and where to find them: overcoming few-shot prompt order sensitivity', in *Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)*. Dublin, pp. 8086–8098. https://doi.org/10.18653/v1/2022.acl-long.556.
-Rao, A. R. and Monroe, K. B. (1989) 'The effect of price, brand name, and store name on buyers' perceptions of product quality: an integrative review', *Journal of Marketing Research*, 26(3), pp. 351–357.
-Sclar, M., Choi, Y., Tsvetkov, Y. and Suhr, A. (2024) 'Quantifying language models' sensitivity to spurious features in prompt design', in *The Twelfth International Conference on Learning Representations (ICLR)*. Available at: https://arxiv.org/abs/2310.11324 [Accessed 26 November 2026].
-Sfeir, G., Nova, G., Hess, S. and van Cranenburgh, S. (2026) 'Can large language models assist choice modelling? Insights into prompting strategies and current models' capabilities', *Journal of Choice Modelling*, 60, 100623.
-Simonson, I. and Tversky, A. (1992) 'Choice in context: tradeoff contrast and extremity aversion', *Journal of Marketing Research*, 29(3), pp. 281–295.
-Tversky, A. and Kahneman, D. (1974) 'Judgment under uncertainty: heuristics and biases', *Science*, 185(4157), pp. 1124–1131.
-Turpin, M., Michael, J., Perez, E. and Bowman, S. R. (2023) 'Language models don't always say what they think: unexplained biases in chain-of-thought prompts', *Advances in Neural Information Processing Systems*, 36.
-Wang, P., Li, L., Chen, L., Cai, Z., Zhu, D., Lin, B., Cao, Y., Kong, L., Liu, Q., Liu, T. and Sui, Z. (2024) 'Large language models are not fair evaluators', in *Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)*. Bangkok, Thailand, August 2024, pp. 9440–9450. https://doi.org/10.18653/v1/2024.acl-long.511.
-Wu, W., Zhao, Q., Chen, H., Zhou, L., Lian, D. and Xie, H. (2025) 'Exploring the choice behavior of large language models', in *Findings of the Association for Computational Linguistics: ACL 2025*. Vienna, pp. 5194–5214. https://doi.org/10.18653/v1/2025.findings-acl.270.
 
-*All fifteen references are verified against their publisher pages (ACL Anthology, ACM Digital Library, arXiv, ICLR, TACL and the Journal of Choice Modelling).*
+Cialdini, R. B. (2001) 'Harnessing the science of persuasion', *Harvard Business Review*, 79(9), pp. 72–81.
+
+Deldjoo, Y., He, Z., McAuley, J., Korikov, A., Sanner, S., Ramisa, A., Vidal, R., Sathiamoorthy, M., Kasirzadeh, A. and Milano, S. (2024) 'A review of modern recommender systems using generative models (Gen-RecSys)', in *Proceedings of the 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining*. Barcelona, Spain, 25–29 August 2024, pp. 6448–6458. https://doi.org/10.1145/3637528.3671474.
+
+Kahneman, D. (2011) *Thinking, fast and slow*. New York: Farrar, Straus and Giroux.
+
+Kumar, A. and Lakkaraju, H. (2024) 'Manipulating large language models to increase product visibility'. *arXiv preprint* arXiv:2404.07981. Available at: https://arxiv.org/abs/2404.07981 [Accessed 26 November 2026].
+
+Liu, N. F., Lin, K., Hewitt, J., Paranjape, A., Bevilacqua, M., Petroni, F. and Liang, P. (2024) 'Lost in the middle: how language models use long contexts', *Transactions of the Association for Computational Linguistics*, 12, pp. 157–173.
+
+Lu, Y., Bartolo, M., Moore, A., Riedel, S. and Stenetorp, P. (2022) 'Fantastically ordered prompts and where to find them: overcoming few-shot prompt order sensitivity', in *Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)*. Dublin, pp. 8086–8098. https://doi.org/10.18653/v1/2022.acl-long.556.
+
+Rao, A. R. and Monroe, K. B. (1989) 'The effect of price, brand name, and store name on buyers' perceptions of product quality: an integrative review', *Journal of Marketing Research*, 26(3), pp. 351–357.
+
+Sclar, M., Choi, Y., Tsvetkov, Y. and Suhr, A. (2024) 'Quantifying language models' sensitivity to spurious features in prompt design', in *The Twelfth International Conference on Learning Representations (ICLR)*. Available at: https://arxiv.org/abs/2310.11324 [Accessed 26 November 2026].
+
+Sfeir, G., Nova, G., Hess, S. and van Cranenburgh, S. (2026) 'Can large language models assist choice modelling? Insights into prompting strategies and current models' capabilities', *Journal of Choice Modelling*, 60, 100623.
+
+Simonson, I. and Tversky, A. (1992) 'Choice in context: tradeoff contrast and extremity aversion', *Journal of Marketing Research*, 29(3), pp. 281–295.
+
+Turpin, M., Michael, J., Perez, E. and Bowman, S. R. (2023) 'Language models don't always say what they think: unexplained biases in chain-of-thought prompts', *Advances in Neural Information Processing Systems*, 36.
+
+Tversky, A. and Kahneman, D. (1974) 'Judgment under uncertainty: heuristics and biases', *Science*, 185(4157), pp. 1124–1131.
+
+Wang, P., Li, L., Chen, L., Cai, Z., Zhu, D., Lin, B., Cao, Y., Kong, L., Liu, Q., Liu, T. and Sui, Z. (2024) 'Large language models are not fair evaluators', in *Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)*. Bangkok, Thailand, August 2024, pp. 9440–9450. https://doi.org/10.18653/v1/2024.acl-long.511.
+
+Wu, W., Zhao, Q., Chen, H., Zhou, L., Lian, D. and Xie, H. (2025) 'Exploring the choice behavior of large language models', in *Findings of the Association for Computational Linguistics: ACL 2025*. Vienna, pp. 5194–5214. https://doi.org/10.18653/v1/2025.findings-acl.270.

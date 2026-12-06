@@ -158,4 +158,5 @@ One row per completed trial in `results/results.csv` (Run 2, 1,041 rows) and `re
 
 - Live report: https://ai-course-recommendation-study.onrender.com/report
 - Replication package (code, data, stimuli, prompts, ledger): https://github.com/chrisgomes1211/ai-course-recommendation-study
-- Demo video: https://youtu.be/A4neeNWcqnk?si=IfySfi5kSa0mXWT0
+- Presentation video: https://youtu.be/xBrC9KlIuZs
+- Artefact demo video: https://youtu.be/AYGMuW0F_4k

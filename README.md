@@ -24,7 +24,7 @@
 
 ## 🎯 Headline result
 
-> **One feature changed — and recommendations multiplied ~30×.**
+> **One feature changed — and recommendations rose ~30 percentage points.**
 >
 > Lifting a single page's star rating from **4.3★ → 4.6★** (everything else byte-identical) moved it from
 > **3 / 597 (0.5%) → 45 / 146 (30.8%)** across the five models present in both runs — Fisher's exact **p < 0.001**.
